@@ -1,4 +1,10 @@
 ## Hi there 👋
+my nane is Ben Rowley, i am currently a first year student studying cyber security
+I thorougly enjoy video games so feel free to ask me anything related to them
+I am not really experienced at coding but i am looking to improve over time but i am really interested in the digital forensics aspect
+you can reach me at b.rowley3635@student.leedsbeckett.ac.uk
+
+
 
 <!--
 **BERowley/BERowley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
